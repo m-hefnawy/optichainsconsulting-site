@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptiChains Consulting | Supply chain consulting in Qatar and the GCC</title>
+<meta name="description" content="Practical supply chain consulting in Qatar and the GCC: planning, inventory, procurement, logistics, ERP and analytics. Makers of Stockastix forecasting and inventory software.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OptiChains Consulting">
+<meta property="og:title" content="OptiChains Consulting | Supply chain consulting in Qatar and the GCC">
+<meta property="og:description" content="Practical supply chain consulting in Qatar and the GCC: planning, inventory, procurement, logistics, ERP and analytics. Makers of Stockastix forecasting and inventory software.">
+<meta property="og:url" content="https://optichainsconsulting.com/">
+<meta property="og:image" content="https://optichainsconsulting.com/images/planning.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="A one-page website for OptiChains Consulting, a supply chain consultancy in Qatar, restyled to match its sister software brand Stockastix. Pale mint and white background with a faint dot grid, a floating white navigation bar, deep navy headlines, real photos in white cards, service cards, a software section linking to Stockastix, industries, examples of work, how we work, about and an enquiry form. Also a consulting firm homepage or B2B services site.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://optichainsconsulting.com/">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+/* Shares the Stockastix theme: white and pale mint grounds, navy ink, Plus Jakarta Sans + Inter.
+   Navy buttons with teal highlights for the parent brand; add class teal on <html> for Stockastix-teal buttons. */
+:root{color-scheme:light;
+--bg:#fff;--pale:#f2f8f6;--pale2:#eaf3f7;--ink:#0b2545;--text:#5a6b80;--line:#dfe7ee;--card:#fff;
+--tealA:#0f766e;--tealB:#14a38f;--tint:#e0f2ee;--dot:#cfdde4;
+--b1:#0b2545;--b2:#1d4e7e;--bsh:rgba(11,37,69,.45);--acc:#0f766e;
+--shadow:0 24px 60px -20px rgba(11,37,69,.22),0 6px 18px -8px rgba(11,37,69,.10)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+:root.teal{--b1:#0f766e;--b2:#14a38f;--bsh:rgba(15,118,110,.6)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:var(--ink);margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.08;font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.hl{background:linear-gradient(90deg,var(--tealA),var(--tealB));-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{padding-block:clamp(64px,8vw,116px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1200px;margin:0 auto}
+.pale{background:var(--pale)}
+.center{text-align:center}
+.center h2,.center .lead{margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);background:var(--tint);border-radius:999px;padding:9px 14px;margin-bottom:22px}
+.eyebrow.plain{background:none;padding:0;margin-bottom:14px}
+.lead{font-size:19px;max-width:34em;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;border:1.5px solid var(--line);background:var(--card);color:var(--ink);transition:transform .15s}
+.btn.main{background:linear-gradient(135deg,var(--b1),var(--b2));border-color:transparent;color:#fff;box-shadow:0 10px 24px -10px var(--bsh)}
+.btn.teal{background:linear-gradient(135deg,var(--tealA),var(--tealB));border-color:transparent;color:#fff;box-shadow:0 10px 24px -10px rgba(15,118,110,.6)}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:16px;height:16px}
+:focus-visible{outline:3px solid var(--tealB);outline-offset:3px}
+
+.navshell{position:sticky;top:0;z-index:20;padding:14px max(3vw,12px) 0}
+nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:26px;background:color-mix(in srgb,#fff 94%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:10px 14px 10px 18px;box-shadow:0 10px 30px -18px rgba(11,37,69,.25)}
+.logo{display:flex;text-decoration:none}
+.logo svg{display:block;width:190px;height:auto}
+.links{display:flex;gap:24px;margin-left:auto;font:600 15px Inter,sans-serif;white-space:nowrap}
+.links a{text-decoration:none;color:var(--ink);padding-block:10px}
+.links a:hover{color:var(--acc)}
+.links .out{color:var(--acc)}
+.navcta{min-height:46px;padding:0 20px}
+.menu{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.menu svg{width:20px;height:20px;margin:auto;display:block}
+.drawer{display:none;max-width:1240px;margin:8px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 18px 18px;box-shadow:var(--shadow)}
+.drawer a{display:block;padding:12px 0;font:600 16px Inter,sans-serif;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0;color:#fff}
+.drawer.open{display:block}
+
+.hero{position:relative;margin-top:-80px;padding-top:150px;background:radial-gradient(1000px 500px at 85% 20%,var(--pale2),transparent 70%),linear-gradient(180deg,var(--pale),var(--bg))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none;opacity:.7}
+.herogrid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px 64px;align-items:center}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
+.stats b{display:block;font:800 clamp(26px,2.8vw,36px)/1 "Plus Jakarta Sans",sans-serif;color:var(--ink);letter-spacing:-.02em}
+.stats span{display:block;margin-top:10px;font:600 12px/1.4 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.media{position:relative}
+.photo{position:relative;margin:0;overflow:hidden;border-radius:20px;background:linear-gradient(135deg,var(--tint),var(--pale2))}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media .photo{aspect-ratio:1/1.02;border:8px solid #fff;box-shadow:var(--shadow)}
+.fcard{position:absolute;left:-36px;bottom:36px;width:min(300px,74%);background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:16px 18px}
+.fcard .t{font:600 13px Inter,sans-serif;color:var(--ink);display:flex;justify-content:space-between;gap:8px}
+.chip{font:700 11.5px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--acc);background:var(--tint);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.fcard ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px;counter-reset:f}
+.fcard li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink)}
+.fcard li::before{counter-increment:f;content:counter(f);width:22px;height:22px;flex:none;border-radius:50%;background:var(--tint);color:var(--acc);font:700 12px/22px Inter,sans-serif;text-align:center}
+.badge{position:absolute;right:-18px;top:34px;background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:12px 16px;display:flex;align-items:center;gap:12px}
+.badge b{display:block;font:800 17px/1.1 "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.badge span{font-size:12.5px}
+.pin{width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+
+.measures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:52px}
+.mi{width:56px;height:56px;margin:0 auto 16px;border-radius:16px;background:var(--tint);display:grid;place-items:center}
+.mi svg{width:26px;height:26px}
+.measures b{display:block;font:700 18px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.measures span{font-size:15px;line-height:1.55;display:block;margin-top:6px;max-width:22em;margin-inline:auto}
+
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 80px;align-items:center}
+.split .photo{aspect-ratio:5/4;box-shadow:var(--shadow)}
+.ticks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.ticks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.ticks li::before{content:"";width:24px;height:24px;border-radius:50%;margin-top:3px;background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 12.5l3 3 7-7' fill='none' stroke='%230f766e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.ticks b{color:var(--ink);font-weight:600}
+.ticks.sm{gap:10px;margin-top:16px;font-size:15.5px}
+
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:52px}
+.svc{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:28px;display:flex;flex-direction:column}
+.svc .mi{margin:0 0 18px;width:48px;height:48px;border-radius:14px}
+.svc p{font-size:16px;margin-top:10px}
+.svc .stx{margin-top:auto;padding-top:18px;font-size:15px;display:flex;gap:10px;align-items:center}
+.svc .stx a{color:var(--acc);font-weight:600}
+
+.soft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px;align-items:center}
+.pcard{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:clamp(22px,3vw,34px)}
+.pcard .h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pcard .fig{height:190px;margin-top:18px}
+.pcard .fig svg{width:100%;height:100%}
+.pcard .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.pcard .row b{display:block;font:800 20px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+.pcard .row span{font-size:13px;line-height:1.4;display:block}
+.pcard small{display:block;margin-top:12px;font-size:12.5px}
+.tag{font:700 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--pale2);color:var(--text)}
+
+.inds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:52px}
+.ind{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.ind .mi{margin:0 0 14px;width:44px;height:44px;border-radius:12px}
+.ind p{font-size:15px;line-height:1.55;margin-top:8px}
+.ind.stx{background:var(--tint);border-color:transparent}
+.ind.stx a{color:var(--acc);font-weight:600}
+
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:52px}
+.case{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:28px;display:flex;flex-direction:column;gap:14px}
+.case .k{font:700 12.5px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.case h3{font-size:19px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:56px;counter-reset:s}
+.step{position:relative;padding-top:26px;border-top:2px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:-2px;left:0;width:48px;border-top:2px solid var(--tealB);padding-top:22px;font:800 15px "Plus Jakarta Sans",sans-serif;color:var(--acc)}
+.step h3{margin-top:30px}
+.step p{margin-top:10px;font-size:16px}
+
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.post{padding:26px 26px 0 0}
+.post+.post{padding-left:26px;border-left:1px solid var(--line)}
+.post span{font:700 12.5px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.post h3{font-size:19px;margin-top:10px}
+.more{display:inline-flex;margin-top:36px;font-weight:600;color:var(--acc);text-decoration:none}
+
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px 72px;align-items:center}
+.about .lead+.lead{margin-top:14px}
+.lcard{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:30px}
+.who{display:flex;align-items:center;gap:16px}
+.av{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,var(--b1),var(--b2));color:#fff;display:grid;place-items:center;font:800 22px "Plus Jakarta Sans",sans-serif;flex:none}
+.who small{display:block;font-size:14px;line-height:1.4}
+.lcard p{margin-top:18px;font-size:16px}
+.lcard a{display:inline-flex;margin-top:16px;color:var(--acc);font-weight:600;text-decoration:none}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px;align-items:start}
+.cinfo{margin-top:30px;display:grid;gap:10px;font-size:16px}
+.cinfo b{color:var(--ink);font-weight:600}
+.contact .photo{aspect-ratio:16/10;margin-top:32px;box-shadow:var(--shadow)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 18px;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:clamp(24px,3vw,40px)}
+label.f,fieldset{display:grid;gap:7px;font:600 14.5px Inter,sans-serif;color:var(--ink)}
+fieldset{border:0;padding:0;margin:0}
+legend{padding:0;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:500;cursor:pointer;min-height:46px}
+.opts input{accent-color:var(--tealA);width:18px;height:18px;margin:0}
+.opts label:has(input:checked){border-color:var(--tealB);background:var(--tint)}
+.full{grid-column:1/-1}
+input:not([type]),input[type=email],textarea{font:16px Inter,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+input:focus,textarea:focus{border-color:var(--tealB);outline:none;box-shadow:0 0 0 4px var(--tint)}
+textarea{min-height:110px;resize:vertical}
+#formnote{font-size:15px}
+#formnote.ok{color:var(--acc);font-weight:600}
+.fine{font-size:15px;margin:0}
+.fine a,.legal a,.tm a,.cinfo a{color:inherit}
+.tm{font-size:13px;margin-top:14px;max-width:none}
+.fcols a.em{overflow-wrap:anywhere}
+
+footer{background:var(--pale);font-size:15px}
+.fcols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
+.fcols p{margin-top:14px;max-width:24em}
+.fcols b{color:var(--ink);display:block;margin-bottom:12px;font-family:"Plus Jakarta Sans",sans-serif}
+.fcols a{display:block;text-decoration:none;padding:4px 0}
+.fcols a:hover{color:var(--acc)}
+.legal{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
+
+@media(max-width:1080px){.links,.navcta{display:none}.menu{display:block}.svcs,.work{grid-template-columns:repeat(2,minmax(0,1fr))}.inds{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.herogrid,.split,.soft,.about,.contact{grid-template-columns:minmax(0,1fr)}.media{margin:0 20px 20px}.split .photo{order:-1}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.posts{grid-template-columns:minmax(0,1fr)}.post+.post{border-left:0;padding-left:0;border-top:1px solid var(--line);margin-top:24px}.post{padding-right:0}}
+@media(max-width:600px){.svcs,.work,.inds,.steps,form,.fcols,.measures{grid-template-columns:minmax(0,1fr)}.stats{gap:10px}.stats span{font-size:11px}.fcard{left:-12px;bottom:18px;width:80%}.badge{right:-10px;top:16px;padding:10px 12px}.media{margin:0 8px 10px}.logo svg{width:160px}.pcard .row{gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="navshell">
+  <nav aria-label="Main">
+    <a class="logo" href="#top" aria-label="OptiChains Consulting home"><span class="lockup" data-w="190"></span></a>
+    <div class="links"><a href="#services">Services</a><a href="#industries">Industries</a><a href="#work">Our work</a><a href="#perspectives">Perspectives</a><a href="#about">About</a><a class="out" href="https://stockastix.io/">Stockastix ↗</a></div>
+    <a class="btn main navcta" href="#contact">Discuss a challenge</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </nav>
+  <div class="drawer" id="drawer">
+    <a href="#services">Services</a><a href="#industries">Industries</a><a href="#work">Our work</a><a href="#perspectives">Perspectives</a><a href="#about">About</a><a href="https://stockastix.io/">Stockastix software ↗</a>
+    <a class="btn main" href="#contact">Discuss a challenge</a>
+  </div>
+</div>
+
+<header class="band hero" id="top">
+  <div class="wrap herogrid">
+    <div>
+      <span class="eyebrow">Supply chain consulting from Qatar</span>
+      <h1>Make better supply chain decisions, and <span class="hl">make them work.</span></h1>
+      <p class="lead">OptiChains works with businesses facing real operational problems: too much stock, unreliable plans, slow processes, or an ERP system that isn't delivering enough value. We help your team understand what's happening, decide what to change, and put the change into practice.</p>
+      <div class="acts">
+        <a class="btn main" href="#contact">Discuss a challenge<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#services">See how we help</a>
+      </div>
+      <div class="stats">
+        <div><b>6</b><span>Service areas</span></div>
+        <div><b>7</b><span>Industries served</span></div>
+        <div><b>SAP · D365</b><span>Systems we work in</span></div>
+      </div>
+    </div>
+    <div class="media">
+      <figure class="photo"><img src="images/team.jpg" style="object-position:45% 50%" alt="A team talking around a computer in an office"></figure>
+      <div class="badge"><div class="pin"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.4 6-10a6 6 0 0 0-12 0c0 4.6 6 10 6 10z" fill="none" stroke="#0f766e" stroke-width="2"/><circle cx="10" cy="8" r="2.2" fill="#0f766e"/></svg></div><div><b>Doha, Qatar</b><span>Working across the GCC</span></div></div>
+      <div class="fcard">
+        <div class="t"><span>How an engagement runs</span><span class="chip">4 steps</span></div>
+        <ol><li>Understand the problem</li><li>Find the cause</li><li>Build the answer</li><li>Put it to work</li></ol>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:clamp(40px,5vw,72px)">
+  <div class="wrap center">
+    <span class="eyebrow plain">What you can expect</span>
+    <h2>Advice that holds up in the warehouse and the ERP</h2>
+    <div class="measures">
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="13" width="5" height="9" rx="1.5" fill="#0f766e" opacity=".5"/><rect x="10.5" y="8" width="5" height="14" rx="1.5" fill="#0f766e" opacity=".75"/><rect x="17" y="4" width="5" height="18" rx="1.5" fill="#0f766e"/></svg></div><b>Know the operation</b><span>Advice grounded in planning, warehouses, projects and ERP.</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="#0f766e" stroke-width="2"/><circle cx="13" cy="13" r="3.5" fill="#0f766e"/></svg></div><b>Use the evidence</b><span>Facts first, with analysis your team can keep using.</span></div>
+      <div><div class="mi"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 4l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z" fill="none" stroke="#0f766e" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 13l2.5 2.5 4.5-5" stroke="#0f766e" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div><b>Make it stick</b><span>Working methods, clear ownership and a practical handover.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pale">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow plain">What we often find</span>
+      <h2>The problem is rarely just one thing</h2>
+      <p class="lead">A stock problem may start in planning. A late delivery may be tied to master data, approvals or supplier performance. We look across the chain before recommending a fix.</p>
+      <ul class="ticks">
+        <li><span><b>The plans don't agree.</b> Sales, supply, inventory and finance work from different assumptions.</span></li>
+        <li><span><b>Stock is in the wrong place.</b> Cash is tied up, yet the item needed today is still unavailable.</span></li>
+        <li><span><b>The ERP isn't helping enough.</b> The system is capable, but process, data or settings don't match how the business works.</span></li>
+        <li><span><b>There are reports, but no decision.</b> Teams see the numbers, but ownership and the next action are unclear.</span></li>
+      </ul>
+    </div>
+    <figure class="photo"><img src="images/planning.jpg" alt="Two colleagues working together at a laptop"></figure>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">Services</span><h2>How we can help</h2><p class="lead">Sometimes the answer is a better process. Sometimes it's better data, clearer ownership or a system change. We bring these together instead of treating them as separate projects.</p></div>
+    <div class="svcs" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band pale" id="stockastix">
+  <div class="wrap soft">
+    <div>
+      <span class="eyebrow">Our software</span>
+      <h2>Stockastix: forecasting and inventory planning, built from our consulting work</h2>
+      <p class="lead">STX Forecast predicts demand item by item and shows how accurate each forecast is, including slow-moving and lumpy spare parts. STX Optimize, coming next, turns those forecasts into safety stock, reorder points and order quantities for the service level you choose.</p>
+      <ul class="ticks">
+        <li><span>Works alongside SAP, Dynamics 365, Odoo or Excel</span></li>
+        <li><span>Start with one upload, no IT project</span></li>
+        <li><span>Built for distributors, parts importers, dealers and manufacturers in the GCC</span></li>
+      </ul>
+      <div class="acts">
+        <a class="btn teal" href="https://stockastix.io/#health">Get a free 50-item lookback ↗</a>
+        <a class="btn" href="https://stockastix.io/">Visit stockastix.io ↗</a>
+      </div>
+    </div>
+    <div class="pcard" aria-label="Stockastix product card with sample data">
+      <div class="h"><span class="stxl"></span><span class="tag">Sample data</span></div>
+      <div class="fig" role="img" aria-label="Sample chart: monthly demand history, then a forecast line with a shaded range"><svg viewBox="0 0 320 190" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 170H320" stroke="#dfe7ee"/><path d="M0 120H320M0 70H320" stroke="#eef3f6"/>
+        <g fill="#cfdde4"><rect x="6" y="120" width="12" height="50" rx="2"/><rect x="24" y="95" width="12" height="75" rx="2"/><rect x="42" y="132" width="12" height="38" rx="2"/><rect x="60" y="88" width="12" height="82" rx="2"/><rect x="78" y="110" width="12" height="60" rx="2"/><rect x="96" y="140" width="12" height="30" rx="2"/><rect x="114" y="100" width="12" height="70" rx="2"/><rect x="132" y="80" width="12" height="90" rx="2"/><rect x="150" y="118" width="12" height="52" rx="2"/><rect x="168" y="96" width="12" height="74" rx="2"/></g>
+        <path d="M186 104 L320 56 L320 150 L186 120 Z" fill="#cdeae4"/>
+        <path d="M186 112 L320 102" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M186 20V170" stroke="#5a6b80" stroke-dasharray="3 4"/>
+      </svg></div>
+      <div class="row"><div><b>Per item</b><span>Forecast range</span></div><div><b>Shown</b><span>Accuracy and bias</span></div><div><b>Next</b><span>Stock policies</span></div></div>
+      <small>Illustration only. See it on your own data at stockastix.io.</small>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="industries">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">Industries</span><h2>Every industry works differently</h2><p class="lead">A refinery, a car distributor and a retail network may use similar planning ideas, but their risks, lead times and daily decisions are very different. We start with that reality.</p></div>
+    <div class="inds" id="inds"></div>
+  </div>
+</section>
+
+<section class="band pale" id="work">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow plain">Examples of our work</span><h2>The kind of problems we take on</h2><p class="lead">These examples are anonymized, but the situations are real.</p></div>
+    <div class="work">
+      <article class="case"><span class="k">Retail and distribution</span><h3>A retailer needed one practical way to forecast demand, replenish stores and manage stock across its network.</h3><div class="tags"><span class="tag">Demand segmentation</span><span class="tag">Multi-location inventory</span><span class="tag">ERP planning</span></div></article>
+      <article class="case"><span class="k">Engineering and projects</span><h3>Project teams needed a clearer view of materials moving through procurement, production and project stock.</h3><div class="tags"><span class="tag">ERP</span><span class="tag">Process diagnosis</span></div></article>
+      <article class="case"><span class="k">Automotive</span><h3>Management needed to see vehicle sales, stock, margin and incentives together, not in separate reports.</h3><div class="tags"><span class="tag">Profitability</span><span class="tag">Decision models</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <span class="eyebrow plain">How we work</span>
+    <h2>Straightforward, evidence-based and close to the work</h2>
+    <p class="lead">We start with the problem, not with a tool. Where software helps, we use the systems you already run or our own Stockastix platform, and we leave your team with something they can actually use.</p>
+    <div class="steps">
+      <div class="step"><h3>Understand</h3><p>Agree what isn't working, who it affects, and what a good result looks like.</p></div>
+      <div class="step"><h3>Find the cause</h3><p>Look at the process, data, controls, system settings and what people actually do.</p></div>
+      <div class="step"><h3>Build the answer</h3><p>Design the process, analysis or system change with the team that will use it.</p></div>
+      <div class="step"><h3>Put it to work</h3><p>Pilot it, measure it, improve it and hand over clear ownership.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="perspectives">
+  <div class="wrap">
+    <span class="eyebrow plain">Perspectives</span>
+    <h2>What we're thinking about</h2>
+    <div class="posts">
+      <article class="post"><span>Optimization</span><h3>Why cost and sustainability should be planned together</h3></article>
+      <article class="post"><span>Logistics</span><h3>Freight visibility is useful. What decision will it help you make?</h3></article>
+      <article class="post"><span>SAP and Dynamics 365</span><h3>Why an ERP project should start with a business decision</h3></article>
+    </div>
+    <a class="more" href="https://www.linkedin.com/company/optichains-consulting-services/">Follow OptiChains on LinkedIn ↗</a>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow plain">About OptiChains</span>
+      <h2>Supply chain advice shaped by operating experience</h2>
+      <p class="lead">OptiChains was created for businesses that need more than a slide deck. We combine supply chain knowledge with hands-on experience of ERP systems, analytics and day-to-day operations.</p>
+      <p class="lead">That means we can discuss the board-level question and still follow it into the planning rule, material flow, system setting or report that needs to change. OptiChains also builds Stockastix, a forecasting and inventory tool for mid-size companies in Qatar and the GCC.</p>
+    </div>
+    <aside class="lcard">
+      <div class="who"><div class="av">MH</div><div><h3>Mohamed Ali Hefnawy</h3><small>Founder and Principal<br>Supply chain and digital transformation</small></div></div>
+      <p>Mohamed has worked across engineering, materials, warehouses, procurement, planning, enterprise systems and business transformation, in both asset-intensive operations and consumer-facing businesses.</p>
+      <a href="https://www.linkedin.com/in/mohamed-ali-hefnawy-86284b19/">View Mohamed's profile ↗</a>
+    </aside>
+  </div>
+</section>
+
+<section class="band pale" id="contact">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow plain">Let's talk</span>
+      <h2>Start with the problem</h2>
+      <p class="lead">You don't need a finished brief. Tell us what's happening, where the team is stuck, and what you'd like to improve. We'll suggest a sensible next step.</p>
+      <div class="cinfo">
+        <div><b>Email</b> <a href="mailto:info@optichainsconsulting.com">info@optichainsconsulting.com</a></div>
+        <div><b>Based in</b> Qatar, working across the GCC</div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input type="text" name="_gotcha" id="f-gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <label class="f">Full name<input name="name" autocomplete="name" placeholder="Your name"></label>
+      <label class="f">Work email<input type="email" name="email" autocomplete="email" placeholder="you@company.com"></label>
+      <label class="f full">Company<input name="company" autocomplete="organization" placeholder="Company name"></label>
+      <fieldset class="full"><legend>I'm interested in</legend><div class="opts"><label><input type="radio" name="int" value="consulting" checked>Consulting</label><label><input type="radio" name="int" value="stockastix">Stockastix software</label><label><input type="radio" name="int" value="both">Both</label></div></fieldset>
+      <label class="f full">What's happening?<textarea name="msg" placeholder="Tell us briefly what isn't working and what you want to improve"></textarea></label>
+      <div class="full"><button class="btn main" type="submit">Send enquiry<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <p class="full fine">We use these details only to reply to your enquiry. See our <a href="privacy.html">privacy notice</a>.</p>
+      <p class="full" id="formnote" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:64px 32px">
+  <div class="wrap">
+    <div class="fcols">
+      <div><span class="lockup" data-w="200"></span><p>Planning, inventory, procurement, logistics, ERP and analytics, from Qatar across the GCC.</p></div>
+      <div><b>Consulting</b><a href="#services">Services</a><a href="#industries">Industries</a><a href="#work">Our work</a><a href="#how">How we work</a></div>
+      <div><b>Company</b><a href="#about">About</a><a href="#perspectives">Perspectives</a><a href="https://www.linkedin.com/company/optichains-consulting-services/">LinkedIn ↗</a><a href="#contact">Contact</a><a class="em" href="mailto:info@optichainsconsulting.com">info@optichainsconsulting.com</a><a href="privacy.html">Privacy notice</a><a href="terms.html">Terms of use</a></div>
+      <div><b>Software</b><a href="https://stockastix.io/">Stockastix ↗</a><a href="https://stockastix.io/#health">Free lookback ↗</a></div>
+    </div>
+    <div class="legal"><span>© 2026 OptiChains Consulting, Doha, Qatar. All rights reserved.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span><span>Photos: Unsplash</span></div>
+    <p class="tm">SAP and S/4HANA are trademarks of SAP SE. Microsoft Dynamics 365 is a trademark of Microsoft Corporation. OptiChains Consulting is not affiliated with or endorsed by these companies.</p>
+  </div>
+</footer>
+
+
+<script src="marks.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
