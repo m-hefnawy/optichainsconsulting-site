@@ -8,6 +8,7 @@ window.OC = (() => {
   const edge = d => d ? ' stroke="rgba(255,255,255,.28)" stroke-width="1.2"' : '';
   const links = (a, b) => `<rect x="6.5" y="13" width="15.5" height="11" rx="5.5" fill="none" stroke="${a}" stroke-width="3"/><rect x="18" y="13" width="15.5" height="11" rx="5.5" fill="none" stroke="${b}" stroke-width="3"/>`;
   const marks = {
+    O: () => `<image href="images/optichains-mark.png" x="0" y="0" width="40" height="40"/>`,
     A: (d, id) => `${defs(id)}<rect x=".6" y=".6" width="38.8" height="38.8" rx="11" fill="url(#${id}n)"${edge(d)}/>${links('#fff', LT)}<path d="M8 31.5h24" stroke="${SL}" stroke-width="2.2" stroke-linecap="round"/>`,
     B: (d, id) => `${defs(id)}<rect width="40" height="40" rx="11" fill="url(#${id}t)"/>${links('#fff', L)}<path d="M8 31.5h24" stroke="${L}" stroke-width="2.2" stroke-linecap="round"/>`,
     C: (d, id) => `${defs(id)}<rect x=".6" y=".6" width="38.8" height="38.8" rx="11" fill="url(#${id}n)"${edge(d)}/><path d="M9.5 27 L19.5 14.5 L30 21.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="27" r="3" fill="#fff"/><circle cx="19.5" cy="14.5" r="3" fill="#fff"/><circle cx="30" cy="21.5" r="3.8" fill="${T2}" stroke="#fff" stroke-width="2"/><path d="M8 33h24" stroke="${SL}" stroke-width="2" stroke-linecap="round"/>`,
@@ -28,11 +29,11 @@ window.OC = (() => {
     const name = k === 'B' ? `<tspan>Opti</tspan><tspan fill="${d ? LT : T}">Chains</tspan>` : 'OptiChains';
     return `<text x="52" y="27" font-family="Plus Jakarta Sans, sans-serif" font-size="25" font-weight="800" letter-spacing="-.02em" fill="${ink}">${name}</text><text x="53" y="45" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="${sub}">Consulting</text>`;
   };
-  const stx = (d) => { const id = 's' + (n++); return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T}"/><stop offset="1" stop-color="${T2}"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#${id})"/><path d="M8 28 C13 28 14 14 20 14 S27 26 32 26" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M8 32h24" stroke="${L}" stroke-width="2.2" stroke-linecap="round"/>`; };
+  const stx = (d) => { const id = 's' + (n++); return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${T}"/><stop offset="1" stop-color="${T2}"/></linearGradient></defs><rect x="7" y="7" width="26" height="26" rx="4" transform="rotate(45 20 20)" fill="url(#${id})"/><path d="M12 23 L17 18 L22 22 L29 14" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`; };
   return {
     keys: Object.keys(marks), info,
     mark: (k, size, d = false) => { const id = 'm' + (n++); return `<svg width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true">${marks[k](d, id)}</svg>`; },
-    lockup: (k, d = false, w = 230) => { const id = 'm' + (n++); return `<svg width="${w}" height="${Math.round(w * 52 / 230)}" viewBox="0 0 230 52" role="img" aria-label="OptiChains Consulting logo, option ${k}"><g transform="translate(0,6)">${marks[k](d, id)}</g>${word(k, d)}</svg>`; },
+    lockup: (k, d = false, w = 230) => { const id = 'm' + (n++); return `<svg width="${w}" height="${Math.round(w * 52 / 230)}" viewBox="0 0 230 52" role="img" aria-label="OptiChains Consulting logo"><g transform="translate(0,6)">${marks[k](d, id)}</g>${word(k, d)}</svg>`; },
     stxLockup: (d = false, w = 230) => `<svg width="${w}" height="${Math.round(w * 52 / 230)}" viewBox="0 0 230 52" role="img" aria-label="Stockastix logo"><g transform="translate(0,6)">${stx(d)}</g><text x="52" y="27" font-family="Plus Jakarta Sans, sans-serif" font-size="25" font-weight="800" letter-spacing="-.02em" fill="${d ? '#fff' : N}">Stockastix</text><text x="53" y="45" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="${d ? '#a9bdd2' : '#5a6b80'}">Forecast. Optimize.</text></svg>`,
     stxMark: size => `<svg width="${size}" height="${size}" viewBox="0 0 40 40" aria-hidden="true">${stx(false)}</svg>`
   };
