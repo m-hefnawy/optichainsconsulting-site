@@ -8,7 +8,6 @@ window.OC = (() => {
   const edge = d => d ? ' stroke="rgba(255,255,255,.28)" stroke-width="1.2"' : '';
   const links = (a, b) => `<rect x="6.5" y="13" width="15.5" height="11" rx="5.5" fill="none" stroke="${a}" stroke-width="3"/><rect x="18" y="13" width="15.5" height="11" rx="5.5" fill="none" stroke="${b}" stroke-width="3"/>`;
   const marks = {
-    O: () => `<image href="images/optichains-mark.png" x="0" y="0" width="40" height="40"/>`,
     A: (d, id) => `${defs(id)}<rect x=".6" y=".6" width="38.8" height="38.8" rx="11" fill="url(#${id}n)"${edge(d)}/>${links('#fff', LT)}<path d="M8 31.5h24" stroke="${SL}" stroke-width="2.2" stroke-linecap="round"/>`,
     B: (d, id) => `${defs(id)}<rect width="40" height="40" rx="11" fill="url(#${id}t)"/>${links('#fff', L)}<path d="M8 31.5h24" stroke="${L}" stroke-width="2.2" stroke-linecap="round"/>`,
     C: (d, id) => `${defs(id)}<rect x=".6" y=".6" width="38.8" height="38.8" rx="11" fill="url(#${id}n)"${edge(d)}/><path d="M9.5 27 L19.5 14.5 L30 21.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="27" r="3" fill="#fff"/><circle cx="19.5" cy="14.5" r="3" fill="#fff"/><circle cx="30" cy="21.5" r="3.8" fill="${T2}" stroke="#fff" stroke-width="2"/><path d="M8 33h24" stroke="${SL}" stroke-width="2" stroke-linecap="round"/>`,

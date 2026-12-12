@@ -25,7 +25,7 @@ document.getElementById('inds').innerHTML=inds.map(([h,p,ic])=>`<article class="
 document.querySelectorAll('.stxm').forEach(e=>e.innerHTML=OC.stxMark(26));
 document.querySelectorAll('.stxl').forEach(e=>e.innerHTML=OC.stxLockup(false,170));
 
-document.querySelectorAll('.lockup').forEach(e=>e.innerHTML=OC.lockup('O',false,+e.dataset.w));
+document.querySelectorAll('.lockup').forEach(e=>e.innerHTML=OC.lockup('A',false,+e.dataset.w));
 
 const menu=document.getElementById('menu'),drawer=document.getElementById('drawer');
 menu.addEventListener('click',()=>{const o=drawer.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
